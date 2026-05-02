@@ -9,8 +9,8 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from src.data_preprocessing import preprocess_input
 
 # Load model
-model = joblib.load("models/churn_model.pkl")
-columns = joblib.load("models/columns.pkl")
+model = joblib.load("C:\\Users\\hp\\OneDrive\\Desktop\\Chur_prediction\\churn-prediction-app\\models\\churn_model.pkl")
+columns = joblib.load("C:\\Users\\hp\\OneDrive\\Desktop\\Chur_prediction\\churn-prediction-app\\models\\columns.pkl")
 
 st.title("Customer Churn Prediction")
 
@@ -25,6 +25,7 @@ monthly_charges = st.number_input(
     value=50.0,
     step=1.0 
 )
+
 
 total_charges = st.number_input(
     "Total Charges",
